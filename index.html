@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <title>Botão Camaleao</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🦎🦎🦎Botão Camaleão🦎🦎🦎</h1>
+    <p class="subt">Altere o fundo da página usando JavaScript.</p>
+    <div class="controle">
+      <button onclick="black()">Fundo black</button
+      ><button class="btn-blue" onclick="azul()">Fundo azul</button
+      ><button class="btn-dark" onclick="escuro()">Tema escuro</button
+      ><button class="btn-colorido" onclick="colorido()">Tema colorido</button
+      ><button class="btn-yellow" onclick="amarelo()">Fundo amarelo</button
+      ><button class="btn-red" onclick="vermelho()">Fundo vermelho</button
+      ><button class="btn-grew" onclick="cinza()">Fundo cinza</button
+      ><button class="btn-purple" onclick="roxo()">Fundo roxo</button>
+    </div>
+    <div class="resultado">Clique em um botão para mudar o visual.</div>
+    <script>
+      function black() {
+        document.body.style.background = "#000000";
+      }
+      function azul() {
+        document.body.style.background = "#2ecc71";
+      }
+      function escuro() {
+        document.body.style.background = "#1a252f";
+      }
+      function colorido() {
+        document.body.style.background =
+          "linear-gradient(45deg, #ff007f, #7f00ff, #00f0ff)";
+      }
+      function amarelo() {
+        document.body.style.background = "#f1c40f";
+      }
+      function vermelho() {
+        document.body.style.background = "#e74c3c";
+      }
+      function cinza() {
+        document.body.style.background = "#95a5a6";
+      }
+      function roxo() {
+        document.body.style.background = "#9b59b6";
+      }
+    </script>
+  </body>
+</html>

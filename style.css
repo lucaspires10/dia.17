@@ -1,0 +1,92 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 40px 20px;
+  transition:
+    background 0.5s ease,
+    color 0.5s ease;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subt {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.controle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(-1px);
+}
+
+button[onclick="black()"] {
+  background-color: #000000;
+}
+.btn-blue {
+  background-color: #2ecc71;
+}
+.btn-dark {
+  background-color: #34495e;
+}
+.btn-colorido {
+  background-image: linear-gradient(45deg, #ff007f, #7f00ff, #00f0ff);
+}
+.btn-yellow {
+  background-color: #f1c40f;
+  color: #333;
+}
+.btn-red {
+  background-color: #e74c3c;
+}
+.btn-grew {
+  background-color: #95a5a6;
+}
+.btn-purple {
+  background-color: #9b59b6;
+}
+
+.resultado {
+  display: inline-block;
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  color: #333;
+}
